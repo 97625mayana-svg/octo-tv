@@ -1,32 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OCTO.TV</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCTO.TV — DIRECT</title>
 <style>
-:root{--bg:#080b09;--panel:#111713;--green:#b6ff35;--text:#f5f7f4;--muted:#9aa69c;--border:#29352c}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(182,255,53,.1),transparent 42%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
-.container{width:min(1100px,calc(100% - 32px));margin:auto}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
-.logo{color:var(--green);font-size:29px;font-weight:900;letter-spacing:-1.5px}.logo span{color:var(--text)}
-nav a{color:var(--green);text-decoration:none;font-size:13px;font-weight:bold;letter-spacing:1.5px;border:1px solid rgba(182,255,53,.45);border-radius:30px;padding:11px 17px}
-main{padding:55px 0 70px}.eyebrow{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:2px}
-h1{font-size:clamp(32px,5vw,48px);margin:12px 0;letter-spacing:-1.5px}.intro{color:var(--muted);line-height:1.6;margin-bottom:30px}
+:root{--green:#9cff00;--bg:#080b09;--panel:#101612;--border:#26352a;--muted:#9aa79d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f4f7f4;font-family:Arial,Helvetica,sans-serif}
+header{height:76px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#090d0a}
+.logo{font-size:27px;font-weight:900;letter-spacing:1px}.logo span{color:var(--green)}
+nav a{color:var(--green);font-weight:bold;text-decoration:none;border-bottom:2px solid var(--green);padding:28px 8px}
+main{width:min(1100px,90%);margin:48px auto}
+.eyebrow{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.intro{color:var(--muted);margin:0 0 28px}
 .player{padding:16px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(145deg,#141c16,#0e130f);box-shadow:0 18px 50px rgba(0,0,0,.28)}
-.player-head{display:flex;justify-content:space-between;align-items:center;padding:2px 2px 15px}.player-title{font-size:13px;font-weight:bold;letter-spacing:1px}
-.status{background:#303a32;color:#dce5dd;font-size:10px;font-weight:bold;letter-spacing:1px;padding:7px 11px;border-radius:30px}
-.screen{aspect-ratio:16/9;width:100%;background:#030504;border:1px solid #263129;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;color:#7f8b81;padding:20px}
-.screen strong{display:block;color:#d8e2d9;font-size:16px;margin-bottom:8px}.screen p{margin:0;font-size:13px}
-.note{color:var(--muted);font-size:12px;line-height:1.5;margin:14px 2px 2px}footer{border-top:1px solid var(--border);padding:22px 0;color:var(--muted);font-size:12px}
-@media(max-width:600px){header{height:72px}.logo{font-size:25px}main{padding-top:38px}.player{padding:10px}}
+.player-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.player-title{font-size:13px;font-weight:bold;letter-spacing:1px}
+.status{font-size:11px;color:var(--green);border:1px solid #49652c;border-radius:20px;padding:6px 10px}
+.screen{width:100%;aspect-ratio:16/9;min-height:260px;background:#030504;border:1px solid #263d2b;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;color:#b7c8b9;overflow:hidden;padding:20px}
+.screen strong{display:block;color:#f4f7f4;font-size:clamp(18px,3vw,25px);margin-bottom:9px}
+.screen p{margin:0;color:var(--muted);font-size:14px}
+footer{width:min(1100px,90%);margin:35px auto;color:#68756b;font-size:12px;border-top:1px solid var(--border);padding:20px 0}
+@media(max-width:600px){header{padding:0 5%;height:66px}.logo{font-size:23px}main{margin:32px auto}.player{padding:10px}.screen{min-height:200px}}
 </style>
 </head>
-<body><div class="container">
-<header><div class="logo">OCTO<span>.TV</span></div><nav><a href="#direct">DIRECT</a></nav></header>
-<main id="direct"><div class="eyebrow">OCTO.TV · ESPACE SPORT</div><h1>Le sport, en direct.</h1>
-<p class="intro">Bienvenue sur OCTO.TV. Votre espace de diffusion est prêt.</p>
-<section class="player" aria-label="Lecteur vidéo"><div class="player-head"><div class="player-title">LECTEUR VIDÉO</div><div class="status">EN ATTENTE</div></div>
-<div class="screen"><div><strong>Aucune vidéo pour le moment</strong><p>Une diffusion autorisée sera bientôt disponible.</p></div></div>
-<p class="note">Le lecteur est vide pour le moment. Vous pourrez ajouter une vidéo autorisée ultérieurement.</p></section></main>
-<footer>© OCTO.TV</footer></div></body></html>
+<body>
+<header>
+  <div class="logo">OCTO<span>.TV</span></div>
+  <nav><a href="#direct">DIRECT</a></nav>
+</header>
+<main id="direct">
+  <div class="eyebrow">VOTRE ESPACE VIDÉO</div>
+  <h1>Regardez en direct.</h1>
+  <p class="intro">Retrouvez vos diffusions directement sur OCTO.TV.</p>
+  <section class="player" aria-label="Lecteur vidéo">
+    <div class="player-head">
+      <div class="player-title">LECTEUR VIDÉO</div>
+      <div class="status">EN ATTENTE</div>
+    </div>
+    <div class="screen">
+      <div>
+        <strong>Aucune vidéo pour le moment</strong>
+        <p>Une diffusion autorisée sera bientôt disponible.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© OCTO.TV — Tous droits réservés.</footer>
+</body>
+</html>
